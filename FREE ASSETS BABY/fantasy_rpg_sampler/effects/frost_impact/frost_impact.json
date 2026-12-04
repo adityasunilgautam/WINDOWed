@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "vfx-frost-impact 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 63
+   },
+   "pivot": {
+    "x": 0.5308641975308642,
+    "y": 0.4444444444444444
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-frost-impact 1.png",
+   "frame": {
+    "x": 81,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 63
+   },
+   "pivot": {
+    "x": 0.5308641975308642,
+    "y": 0.4444444444444444
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-frost-impact 2.png",
+   "frame": {
+    "x": 162,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 63
+   },
+   "pivot": {
+    "x": 0.5308641975308642,
+    "y": 0.4444444444444444
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-frost-impact 3.png",
+   "frame": {
+    "x": 243,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 63
+   },
+   "pivot": {
+    "x": 0.5308641975308642,
+    "y": 0.4444444444444444
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-frost-impact 4.png",
+   "frame": {
+    "x": 0,
+    "y": 63,
+    "w": 81,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 63
+   },
+   "pivot": {
+    "x": 0.5308641975308642,
+    "y": 0.4444444444444444
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-frost-impact 5.png",
+   "frame": {
+    "x": 81,
+    "y": 63,
+    "w": 81,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 63
+   },
+   "pivot": {
+    "x": 0.5308641975308642,
+    "y": 0.4444444444444444
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-frost-impact 6.png",
+   "frame": {
+    "x": 162,
+    "y": 63,
+    "w": 81,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 63
+   },
+   "pivot": {
+    "x": 0.5308641975308642,
+    "y": 0.4444444444444444
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-frost-impact 7.png",
+   "frame": {
+    "x": 243,
+    "y": 63,
+    "w": 81,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 63
+   },
+   "pivot": {
+    "x": 0.5308641975308642,
+    "y": 0.4444444444444444
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-frost-impact 8.png",
+   "frame": {
+    "x": 0,
+    "y": 126,
+    "w": 81,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 63
+   },
+   "pivot": {
+    "x": 0.5308641975308642,
+    "y": 0.4444444444444444
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-frost-impact 9.png",
+   "frame": {
+    "x": 81,
+    "y": 126,
+    "w": 81,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 63
+   },
+   "pivot": {
+    "x": 0.5308641975308642,
+    "y": 0.4444444444444444
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-frost-impact 10.png",
+   "frame": {
+    "x": 162,
+    "y": 126,
+    "w": 81,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 63
+   },
+   "pivot": {
+    "x": 0.5308641975308642,
+    "y": 0.4444444444444444
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-frost-impact 11.png",
+   "frame": {
+    "x": 243,
+    "y": 126,
+    "w": 81,
+    "h": 63
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 81,
+    "h": 63
+   },
+   "sourceSize": {
+    "w": 81,
+    "h": 63
+   },
+   "pivot": {
+    "x": 0.5308641975308642,
+    "y": 0.4444444444444444
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "vfx-frost-impact.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 324,
+   "h": 189
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "origin",
+   "x": 43,
+   "y": 28
+  },
+  "frameTags": [
+   {
+    "name": "vfx-frost-impact",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

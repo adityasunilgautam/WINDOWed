@@ -1,0 +1,339 @@
+{
+ "frames": [
+  {
+   "filename": "vfx-sword-clash 0.png",
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 82,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.5365853658536586,
+    "y": 0.4057971014492754
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-sword-clash 1.png",
+   "frame": {
+    "x": 82,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 82,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.5365853658536586,
+    "y": 0.4057971014492754
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-sword-clash 2.png",
+   "frame": {
+    "x": 164,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 82,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.5365853658536586,
+    "y": 0.4057971014492754
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-sword-clash 3.png",
+   "frame": {
+    "x": 246,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 82,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.5365853658536586,
+    "y": 0.4057971014492754
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-sword-clash 4.png",
+   "frame": {
+    "x": 0,
+    "y": 69,
+    "w": 82,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 82,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.5365853658536586,
+    "y": 0.4057971014492754
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-sword-clash 5.png",
+   "frame": {
+    "x": 82,
+    "y": 69,
+    "w": 82,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 82,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.5365853658536586,
+    "y": 0.4057971014492754
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-sword-clash 6.png",
+   "frame": {
+    "x": 164,
+    "y": 69,
+    "w": 82,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 82,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.5365853658536586,
+    "y": 0.4057971014492754
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-sword-clash 7.png",
+   "frame": {
+    "x": 246,
+    "y": 69,
+    "w": 82,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 82,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.5365853658536586,
+    "y": 0.4057971014492754
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-sword-clash 8.png",
+   "frame": {
+    "x": 0,
+    "y": 138,
+    "w": 82,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 82,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.5365853658536586,
+    "y": 0.4057971014492754
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-sword-clash 9.png",
+   "frame": {
+    "x": 82,
+    "y": 138,
+    "w": 82,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 82,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.5365853658536586,
+    "y": 0.4057971014492754
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-sword-clash 10.png",
+   "frame": {
+    "x": 164,
+    "y": 138,
+    "w": 82,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 82,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.5365853658536586,
+    "y": 0.4057971014492754
+   },
+   "duration": 63
+  },
+  {
+   "filename": "vfx-sword-clash 11.png",
+   "frame": {
+    "x": 246,
+    "y": 138,
+    "w": 82,
+    "h": 69
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 82,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 82,
+    "h": 69
+   },
+   "pivot": {
+    "x": 0.5365853658536586,
+    "y": 0.4057971014492754
+   },
+   "duration": 63
+  }
+ ],
+ "meta": {
+  "app": "PixelLab VFX Creator",
+  "image": "vfx-sword-clash.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 328,
+   "h": 207
+  },
+  "scale": "1",
+  "anchor": {
+   "kind": "origin",
+   "x": 44,
+   "y": 28
+  },
+  "frameTags": [
+   {
+    "name": "vfx-sword-clash",
+    "from": 0,
+    "to": 11,
+    "direction": "forward"
+   }
+  ]
+ }
+}

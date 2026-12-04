@@ -1,0 +1,401 @@
+id,title,category,family,part,material,material_id,state,variant_id,ports,placement,filename
+001,Street East West,Streets and Alleys,road,EW,stone_oak,0,standard,0,EW,grid,001_street_east_west_stone_oak_standard.png
+002,Street East West,Streets and Alleys,road,EW,stone_oak,0,weathered,1,EW,grid,002_street_east_west_stone_oak_weathered.png
+003,Street East West,Streets and Alleys,road,EW,limewash_walnut,1,standard,0,EW,grid,003_street_east_west_limewash_walnut_standard.png
+004,Street East West,Streets and Alleys,road,EW,limewash_walnut,1,weathered,1,EW,grid,004_street_east_west_limewash_walnut_weathered.png
+005,Street East West,Streets and Alleys,road,EW,terracotta_cedar,2,standard,0,EW,grid,005_street_east_west_terracotta_cedar_standard.png
+006,Street East West,Streets and Alleys,road,EW,terracotta_cedar,2,weathered,1,EW,grid,006_street_east_west_terracotta_cedar_weathered.png
+007,Street East West,Streets and Alleys,road,EW,slate_whitewood,3,standard,0,EW,grid,007_street_east_west_slate_whitewood_standard.png
+008,Street East West,Streets and Alleys,road,EW,slate_whitewood,3,weathered,1,EW,grid,008_street_east_west_slate_whitewood_weathered.png
+009,Street North South,Streets and Alleys,road,NS,stone_oak,0,standard,0,NS,grid,009_street_north_south_stone_oak_standard.png
+010,Street North South,Streets and Alleys,road,NS,stone_oak,0,weathered,1,NS,grid,010_street_north_south_stone_oak_weathered.png
+011,Street North South,Streets and Alleys,road,NS,limewash_walnut,1,standard,0,NS,grid,011_street_north_south_limewash_walnut_standard.png
+012,Street North South,Streets and Alleys,road,NS,limewash_walnut,1,weathered,1,NS,grid,012_street_north_south_limewash_walnut_weathered.png
+013,Street North South,Streets and Alleys,road,NS,terracotta_cedar,2,standard,0,NS,grid,013_street_north_south_terracotta_cedar_standard.png
+014,Street North South,Streets and Alleys,road,NS,terracotta_cedar,2,weathered,1,NS,grid,014_street_north_south_terracotta_cedar_weathered.png
+015,Street North South,Streets and Alleys,road,NS,slate_whitewood,3,standard,0,NS,grid,015_street_north_south_slate_whitewood_standard.png
+016,Street North South,Streets and Alleys,road,NS,slate_whitewood,3,weathered,1,NS,grid,016_street_north_south_slate_whitewood_weathered.png
+017,Street Northeast Bend,Streets and Alleys,road,NE,stone_oak,0,standard,0,NE,grid,017_street_northeast_bend_stone_oak_standard.png
+018,Street Northeast Bend,Streets and Alleys,road,NE,stone_oak,0,weathered,1,NE,grid,018_street_northeast_bend_stone_oak_weathered.png
+019,Street Northeast Bend,Streets and Alleys,road,NE,limewash_walnut,1,standard,0,NE,grid,019_street_northeast_bend_limewash_walnut_standard.png
+020,Street Northeast Bend,Streets and Alleys,road,NE,limewash_walnut,1,weathered,1,NE,grid,020_street_northeast_bend_limewash_walnut_weathered.png
+021,Street Northeast Bend,Streets and Alleys,road,NE,terracotta_cedar,2,standard,0,NE,grid,021_street_northeast_bend_terracotta_cedar_standard.png
+022,Street Northeast Bend,Streets and Alleys,road,NE,terracotta_cedar,2,weathered,1,NE,grid,022_street_northeast_bend_terracotta_cedar_weathered.png
+023,Street Northeast Bend,Streets and Alleys,road,NE,slate_whitewood,3,standard,0,NE,grid,023_street_northeast_bend_slate_whitewood_standard.png
+024,Street Northeast Bend,Streets and Alleys,road,NE,slate_whitewood,3,weathered,1,NE,grid,024_street_northeast_bend_slate_whitewood_weathered.png
+025,Street Southeast Bend,Streets and Alleys,road,ES,stone_oak,0,standard,0,ES,grid,025_street_southeast_bend_stone_oak_standard.png
+026,Street Southeast Bend,Streets and Alleys,road,ES,stone_oak,0,weathered,1,ES,grid,026_street_southeast_bend_stone_oak_weathered.png
+027,Street Southeast Bend,Streets and Alleys,road,ES,limewash_walnut,1,standard,0,ES,grid,027_street_southeast_bend_limewash_walnut_standard.png
+028,Street Southeast Bend,Streets and Alleys,road,ES,limewash_walnut,1,weathered,1,ES,grid,028_street_southeast_bend_limewash_walnut_weathered.png
+029,Street Southeast Bend,Streets and Alleys,road,ES,terracotta_cedar,2,standard,0,ES,grid,029_street_southeast_bend_terracotta_cedar_standard.png
+030,Street Southeast Bend,Streets and Alleys,road,ES,terracotta_cedar,2,weathered,1,ES,grid,030_street_southeast_bend_terracotta_cedar_weathered.png
+031,Street Southeast Bend,Streets and Alleys,road,ES,slate_whitewood,3,standard,0,ES,grid,031_street_southeast_bend_slate_whitewood_standard.png
+032,Street Southeast Bend,Streets and Alleys,road,ES,slate_whitewood,3,weathered,1,ES,grid,032_street_southeast_bend_slate_whitewood_weathered.png
+033,Street Southwest Bend,Streets and Alleys,road,SW,stone_oak,0,standard,0,SW,grid,033_street_southwest_bend_stone_oak_standard.png
+034,Street Southwest Bend,Streets and Alleys,road,SW,stone_oak,0,weathered,1,SW,grid,034_street_southwest_bend_stone_oak_weathered.png
+035,Street Southwest Bend,Streets and Alleys,road,SW,limewash_walnut,1,standard,0,SW,grid,035_street_southwest_bend_limewash_walnut_standard.png
+036,Street Southwest Bend,Streets and Alleys,road,SW,limewash_walnut,1,weathered,1,SW,grid,036_street_southwest_bend_limewash_walnut_weathered.png
+037,Street Southwest Bend,Streets and Alleys,road,SW,terracotta_cedar,2,standard,0,SW,grid,037_street_southwest_bend_terracotta_cedar_standard.png
+038,Street Southwest Bend,Streets and Alleys,road,SW,terracotta_cedar,2,weathered,1,SW,grid,038_street_southwest_bend_terracotta_cedar_weathered.png
+039,Street Southwest Bend,Streets and Alleys,road,SW,slate_whitewood,3,standard,0,SW,grid,039_street_southwest_bend_slate_whitewood_standard.png
+040,Street Southwest Bend,Streets and Alleys,road,SW,slate_whitewood,3,weathered,1,SW,grid,040_street_southwest_bend_slate_whitewood_weathered.png
+041,Street Northwest Bend,Streets and Alleys,road,NW,stone_oak,0,standard,0,NW,grid,041_street_northwest_bend_stone_oak_standard.png
+042,Street Northwest Bend,Streets and Alleys,road,NW,stone_oak,0,weathered,1,NW,grid,042_street_northwest_bend_stone_oak_weathered.png
+043,Street Northwest Bend,Streets and Alleys,road,NW,limewash_walnut,1,standard,0,NW,grid,043_street_northwest_bend_limewash_walnut_standard.png
+044,Street Northwest Bend,Streets and Alleys,road,NW,limewash_walnut,1,weathered,1,NW,grid,044_street_northwest_bend_limewash_walnut_weathered.png
+045,Street Northwest Bend,Streets and Alleys,road,NW,terracotta_cedar,2,standard,0,NW,grid,045_street_northwest_bend_terracotta_cedar_standard.png
+046,Street Northwest Bend,Streets and Alleys,road,NW,terracotta_cedar,2,weathered,1,NW,grid,046_street_northwest_bend_terracotta_cedar_weathered.png
+047,Street Northwest Bend,Streets and Alleys,road,NW,slate_whitewood,3,standard,0,NW,grid,047_street_northwest_bend_slate_whitewood_standard.png
+048,Street Northwest Bend,Streets and Alleys,road,NW,slate_whitewood,3,weathered,1,NW,grid,048_street_northwest_bend_slate_whitewood_weathered.png
+049,Street North Junction,Streets and Alleys,road,NEW,stone_oak,0,standard,0,NEW,grid,049_street_north_junction_stone_oak_standard.png
+050,Street North Junction,Streets and Alleys,road,NEW,stone_oak,0,weathered,1,NEW,grid,050_street_north_junction_stone_oak_weathered.png
+051,Street North Junction,Streets and Alleys,road,NEW,limewash_walnut,1,standard,0,NEW,grid,051_street_north_junction_limewash_walnut_standard.png
+052,Street North Junction,Streets and Alleys,road,NEW,limewash_walnut,1,weathered,1,NEW,grid,052_street_north_junction_limewash_walnut_weathered.png
+053,Street North Junction,Streets and Alleys,road,NEW,terracotta_cedar,2,standard,0,NEW,grid,053_street_north_junction_terracotta_cedar_standard.png
+054,Street North Junction,Streets and Alleys,road,NEW,terracotta_cedar,2,weathered,1,NEW,grid,054_street_north_junction_terracotta_cedar_weathered.png
+055,Street North Junction,Streets and Alleys,road,NEW,slate_whitewood,3,standard,0,NEW,grid,055_street_north_junction_slate_whitewood_standard.png
+056,Street North Junction,Streets and Alleys,road,NEW,slate_whitewood,3,weathered,1,NEW,grid,056_street_north_junction_slate_whitewood_weathered.png
+057,Street South Junction,Streets and Alleys,road,ESW,stone_oak,0,standard,0,ESW,grid,057_street_south_junction_stone_oak_standard.png
+058,Street South Junction,Streets and Alleys,road,ESW,stone_oak,0,weathered,1,ESW,grid,058_street_south_junction_stone_oak_weathered.png
+059,Street South Junction,Streets and Alleys,road,ESW,limewash_walnut,1,standard,0,ESW,grid,059_street_south_junction_limewash_walnut_standard.png
+060,Street South Junction,Streets and Alleys,road,ESW,limewash_walnut,1,weathered,1,ESW,grid,060_street_south_junction_limewash_walnut_weathered.png
+061,Street South Junction,Streets and Alleys,road,ESW,terracotta_cedar,2,standard,0,ESW,grid,061_street_south_junction_terracotta_cedar_standard.png
+062,Street South Junction,Streets and Alleys,road,ESW,terracotta_cedar,2,weathered,1,ESW,grid,062_street_south_junction_terracotta_cedar_weathered.png
+063,Street South Junction,Streets and Alleys,road,ESW,slate_whitewood,3,standard,0,ESW,grid,063_street_south_junction_slate_whitewood_standard.png
+064,Street South Junction,Streets and Alleys,road,ESW,slate_whitewood,3,weathered,1,ESW,grid,064_street_south_junction_slate_whitewood_weathered.png
+065,Street East Junction,Streets and Alleys,road,NES,stone_oak,0,standard,0,NES,grid,065_street_east_junction_stone_oak_standard.png
+066,Street East Junction,Streets and Alleys,road,NES,stone_oak,0,weathered,1,NES,grid,066_street_east_junction_stone_oak_weathered.png
+067,Street East Junction,Streets and Alleys,road,NES,limewash_walnut,1,standard,0,NES,grid,067_street_east_junction_limewash_walnut_standard.png
+068,Street East Junction,Streets and Alleys,road,NES,limewash_walnut,1,weathered,1,NES,grid,068_street_east_junction_limewash_walnut_weathered.png
+069,Street East Junction,Streets and Alleys,road,NES,terracotta_cedar,2,standard,0,NES,grid,069_street_east_junction_terracotta_cedar_standard.png
+070,Street East Junction,Streets and Alleys,road,NES,terracotta_cedar,2,weathered,1,NES,grid,070_street_east_junction_terracotta_cedar_weathered.png
+071,Street East Junction,Streets and Alleys,road,NES,slate_whitewood,3,standard,0,NES,grid,071_street_east_junction_slate_whitewood_standard.png
+072,Street East Junction,Streets and Alleys,road,NES,slate_whitewood,3,weathered,1,NES,grid,072_street_east_junction_slate_whitewood_weathered.png
+073,Street West Junction,Streets and Alleys,road,NSW,stone_oak,0,standard,0,NSW,grid,073_street_west_junction_stone_oak_standard.png
+074,Street West Junction,Streets and Alleys,road,NSW,stone_oak,0,weathered,1,NSW,grid,074_street_west_junction_stone_oak_weathered.png
+075,Street West Junction,Streets and Alleys,road,NSW,limewash_walnut,1,standard,0,NSW,grid,075_street_west_junction_limewash_walnut_standard.png
+076,Street West Junction,Streets and Alleys,road,NSW,limewash_walnut,1,weathered,1,NSW,grid,076_street_west_junction_limewash_walnut_weathered.png
+077,Street West Junction,Streets and Alleys,road,NSW,terracotta_cedar,2,standard,0,NSW,grid,077_street_west_junction_terracotta_cedar_standard.png
+078,Street West Junction,Streets and Alleys,road,NSW,terracotta_cedar,2,weathered,1,NSW,grid,078_street_west_junction_terracotta_cedar_weathered.png
+079,Street West Junction,Streets and Alleys,road,NSW,slate_whitewood,3,standard,0,NSW,grid,079_street_west_junction_slate_whitewood_standard.png
+080,Street West Junction,Streets and Alleys,road,NSW,slate_whitewood,3,weathered,1,NSW,grid,080_street_west_junction_slate_whitewood_weathered.png
+081,Street Crossroads,Streets and Alleys,road,NESW,stone_oak,0,standard,0,NESW,grid,081_street_crossroads_stone_oak_standard.png
+082,Street Crossroads,Streets and Alleys,road,NESW,stone_oak,0,weathered,1,NESW,grid,082_street_crossroads_stone_oak_weathered.png
+083,Street Crossroads,Streets and Alleys,road,NESW,limewash_walnut,1,standard,0,NESW,grid,083_street_crossroads_limewash_walnut_standard.png
+084,Street Crossroads,Streets and Alleys,road,NESW,limewash_walnut,1,weathered,1,NESW,grid,084_street_crossroads_limewash_walnut_weathered.png
+085,Street Crossroads,Streets and Alleys,road,NESW,terracotta_cedar,2,standard,0,NESW,grid,085_street_crossroads_terracotta_cedar_standard.png
+086,Street Crossroads,Streets and Alleys,road,NESW,terracotta_cedar,2,weathered,1,NESW,grid,086_street_crossroads_terracotta_cedar_weathered.png
+087,Street Crossroads,Streets and Alleys,road,NESW,slate_whitewood,3,standard,0,NESW,grid,087_street_crossroads_slate_whitewood_standard.png
+088,Street Crossroads,Streets and Alleys,road,NESW,slate_whitewood,3,weathered,1,NESW,grid,088_street_crossroads_slate_whitewood_weathered.png
+089,Street West End,Streets and Alleys,road,W,stone_oak,0,standard,0,W,grid,089_street_west_end_stone_oak_standard.png
+090,Street West End,Streets and Alleys,road,W,stone_oak,0,weathered,1,W,grid,090_street_west_end_stone_oak_weathered.png
+091,Street West End,Streets and Alleys,road,W,limewash_walnut,1,standard,0,W,grid,091_street_west_end_limewash_walnut_standard.png
+092,Street West End,Streets and Alleys,road,W,limewash_walnut,1,weathered,1,W,grid,092_street_west_end_limewash_walnut_weathered.png
+093,Street West End,Streets and Alleys,road,W,terracotta_cedar,2,standard,0,W,grid,093_street_west_end_terracotta_cedar_standard.png
+094,Street West End,Streets and Alleys,road,W,terracotta_cedar,2,weathered,1,W,grid,094_street_west_end_terracotta_cedar_weathered.png
+095,Street West End,Streets and Alleys,road,W,slate_whitewood,3,standard,0,W,grid,095_street_west_end_slate_whitewood_standard.png
+096,Street West End,Streets and Alleys,road,W,slate_whitewood,3,weathered,1,W,grid,096_street_west_end_slate_whitewood_weathered.png
+097,Street East End,Streets and Alleys,road,E,stone_oak,0,standard,0,E,grid,097_street_east_end_stone_oak_standard.png
+098,Street East End,Streets and Alleys,road,E,stone_oak,0,weathered,1,E,grid,098_street_east_end_stone_oak_weathered.png
+099,Street East End,Streets and Alleys,road,E,limewash_walnut,1,standard,0,E,grid,099_street_east_end_limewash_walnut_standard.png
+100,Street East End,Streets and Alleys,road,E,limewash_walnut,1,weathered,1,E,grid,100_street_east_end_limewash_walnut_weathered.png
+101,Street East End,Streets and Alleys,road,E,terracotta_cedar,2,standard,0,E,grid,101_street_east_end_terracotta_cedar_standard.png
+102,Street East End,Streets and Alleys,road,E,terracotta_cedar,2,weathered,1,E,grid,102_street_east_end_terracotta_cedar_weathered.png
+103,Street East End,Streets and Alleys,road,E,slate_whitewood,3,standard,0,E,grid,103_street_east_end_slate_whitewood_standard.png
+104,Street East End,Streets and Alleys,road,E,slate_whitewood,3,weathered,1,E,grid,104_street_east_end_slate_whitewood_weathered.png
+105,Alley East West,Streets and Alleys,alley,EW,stone_oak,0,standard,0,EW,grid,105_alley_east_west_stone_oak_standard.png
+106,Alley East West,Streets and Alleys,alley,EW,stone_oak,0,weathered,1,EW,grid,106_alley_east_west_stone_oak_weathered.png
+107,Alley East West,Streets and Alleys,alley,EW,limewash_walnut,1,standard,0,EW,grid,107_alley_east_west_limewash_walnut_standard.png
+108,Alley East West,Streets and Alleys,alley,EW,limewash_walnut,1,weathered,1,EW,grid,108_alley_east_west_limewash_walnut_weathered.png
+109,Alley East West,Streets and Alleys,alley,EW,terracotta_cedar,2,standard,0,EW,grid,109_alley_east_west_terracotta_cedar_standard.png
+110,Alley East West,Streets and Alleys,alley,EW,terracotta_cedar,2,weathered,1,EW,grid,110_alley_east_west_terracotta_cedar_weathered.png
+111,Alley East West,Streets and Alleys,alley,EW,slate_whitewood,3,standard,0,EW,grid,111_alley_east_west_slate_whitewood_standard.png
+112,Alley East West,Streets and Alleys,alley,EW,slate_whitewood,3,weathered,1,EW,grid,112_alley_east_west_slate_whitewood_weathered.png
+113,Alley North South,Streets and Alleys,alley,NS,stone_oak,0,standard,0,NS,grid,113_alley_north_south_stone_oak_standard.png
+114,Alley North South,Streets and Alleys,alley,NS,stone_oak,0,weathered,1,NS,grid,114_alley_north_south_stone_oak_weathered.png
+115,Alley North South,Streets and Alleys,alley,NS,limewash_walnut,1,standard,0,NS,grid,115_alley_north_south_limewash_walnut_standard.png
+116,Alley North South,Streets and Alleys,alley,NS,limewash_walnut,1,weathered,1,NS,grid,116_alley_north_south_limewash_walnut_weathered.png
+117,Alley North South,Streets and Alleys,alley,NS,terracotta_cedar,2,standard,0,NS,grid,117_alley_north_south_terracotta_cedar_standard.png
+118,Alley North South,Streets and Alleys,alley,NS,terracotta_cedar,2,weathered,1,NS,grid,118_alley_north_south_terracotta_cedar_weathered.png
+119,Alley North South,Streets and Alleys,alley,NS,slate_whitewood,3,standard,0,NS,grid,119_alley_north_south_slate_whitewood_standard.png
+120,Alley North South,Streets and Alleys,alley,NS,slate_whitewood,3,weathered,1,NS,grid,120_alley_north_south_slate_whitewood_weathered.png
+121,Alley Northeast Bend,Streets and Alleys,alley,NE,stone_oak,0,standard,0,NE,grid,121_alley_northeast_bend_stone_oak_standard.png
+122,Alley Northeast Bend,Streets and Alleys,alley,NE,stone_oak,0,weathered,1,NE,grid,122_alley_northeast_bend_stone_oak_weathered.png
+123,Alley Northeast Bend,Streets and Alleys,alley,NE,limewash_walnut,1,standard,0,NE,grid,123_alley_northeast_bend_limewash_walnut_standard.png
+124,Alley Northeast Bend,Streets and Alleys,alley,NE,limewash_walnut,1,weathered,1,NE,grid,124_alley_northeast_bend_limewash_walnut_weathered.png
+125,Alley Northeast Bend,Streets and Alleys,alley,NE,terracotta_cedar,2,standard,0,NE,grid,125_alley_northeast_bend_terracotta_cedar_standard.png
+126,Alley Northeast Bend,Streets and Alleys,alley,NE,terracotta_cedar,2,weathered,1,NE,grid,126_alley_northeast_bend_terracotta_cedar_weathered.png
+127,Alley Northeast Bend,Streets and Alleys,alley,NE,slate_whitewood,3,standard,0,NE,grid,127_alley_northeast_bend_slate_whitewood_standard.png
+128,Alley Northeast Bend,Streets and Alleys,alley,NE,slate_whitewood,3,weathered,1,NE,grid,128_alley_northeast_bend_slate_whitewood_weathered.png
+129,Alley Tee Junction,Streets and Alleys,alley,NEW,stone_oak,0,standard,0,NEW,grid,129_alley_tee_junction_stone_oak_standard.png
+130,Alley Tee Junction,Streets and Alleys,alley,NEW,stone_oak,0,weathered,1,NEW,grid,130_alley_tee_junction_stone_oak_weathered.png
+131,Alley Tee Junction,Streets and Alleys,alley,NEW,limewash_walnut,1,standard,0,NEW,grid,131_alley_tee_junction_limewash_walnut_standard.png
+132,Alley Tee Junction,Streets and Alleys,alley,NEW,limewash_walnut,1,weathered,1,NEW,grid,132_alley_tee_junction_limewash_walnut_weathered.png
+133,Alley Tee Junction,Streets and Alleys,alley,NEW,terracotta_cedar,2,standard,0,NEW,grid,133_alley_tee_junction_terracotta_cedar_standard.png
+134,Alley Tee Junction,Streets and Alleys,alley,NEW,terracotta_cedar,2,weathered,1,NEW,grid,134_alley_tee_junction_terracotta_cedar_weathered.png
+135,Alley Tee Junction,Streets and Alleys,alley,NEW,slate_whitewood,3,standard,0,NEW,grid,135_alley_tee_junction_slate_whitewood_standard.png
+136,Alley Tee Junction,Streets and Alleys,alley,NEW,slate_whitewood,3,weathered,1,NEW,grid,136_alley_tee_junction_slate_whitewood_weathered.png
+137,Market Square Paving,Streets and Alleys,surface,flags,stone_oak,0,standard,0,,grid,137_market_square_paving_stone_oak_standard.png
+138,Market Square Paving,Streets and Alleys,surface,flags,stone_oak,0,weathered,1,,grid,138_market_square_paving_stone_oak_weathered.png
+139,Market Square Paving,Streets and Alleys,surface,flags,limewash_walnut,1,standard,0,,grid,139_market_square_paving_limewash_walnut_standard.png
+140,Market Square Paving,Streets and Alleys,surface,flags,limewash_walnut,1,weathered,1,,grid,140_market_square_paving_limewash_walnut_weathered.png
+141,Market Square Paving,Streets and Alleys,surface,flags,terracotta_cedar,2,standard,0,,grid,141_market_square_paving_terracotta_cedar_standard.png
+142,Market Square Paving,Streets and Alleys,surface,flags,terracotta_cedar,2,weathered,1,,grid,142_market_square_paving_terracotta_cedar_weathered.png
+143,Market Square Paving,Streets and Alleys,surface,flags,slate_whitewood,3,standard,0,,grid,143_market_square_paving_slate_whitewood_standard.png
+144,Market Square Paving,Streets and Alleys,surface,flags,slate_whitewood,3,weathered,1,,grid,144_market_square_paving_slate_whitewood_weathered.png
+145,Open Street Plaza,Streets and Alleys,surface,setts,stone_oak,0,standard,0,,grid,145_open_street_plaza_stone_oak_standard.png
+146,Open Street Plaza,Streets and Alleys,surface,setts,stone_oak,0,weathered,1,,grid,146_open_street_plaza_stone_oak_weathered.png
+147,Open Street Plaza,Streets and Alleys,surface,setts,limewash_walnut,1,standard,0,,grid,147_open_street_plaza_limewash_walnut_standard.png
+148,Open Street Plaza,Streets and Alleys,surface,setts,limewash_walnut,1,weathered,1,,grid,148_open_street_plaza_limewash_walnut_weathered.png
+149,Open Street Plaza,Streets and Alleys,surface,setts,terracotta_cedar,2,standard,0,,grid,149_open_street_plaza_terracotta_cedar_standard.png
+150,Open Street Plaza,Streets and Alleys,surface,setts,terracotta_cedar,2,weathered,1,,grid,150_open_street_plaza_terracotta_cedar_weathered.png
+151,Open Street Plaza,Streets and Alleys,surface,setts,slate_whitewood,3,standard,0,,grid,151_open_street_plaza_slate_whitewood_standard.png
+152,Open Street Plaza,Streets and Alleys,surface,setts,slate_whitewood,3,weathered,1,,grid,152_open_street_plaza_slate_whitewood_weathered.png
+153,Wet Stone Setts,Streets and Alleys,surface,bricks,stone_oak,0,standard,0,,grid,153_wet_stone_setts_stone_oak_standard.png
+154,Wet Stone Setts,Streets and Alleys,surface,bricks,stone_oak,0,weathered,1,,grid,154_wet_stone_setts_stone_oak_weathered.png
+155,Wet Stone Setts,Streets and Alleys,surface,bricks,limewash_walnut,1,standard,0,,grid,155_wet_stone_setts_limewash_walnut_standard.png
+156,Wet Stone Setts,Streets and Alleys,surface,bricks,limewash_walnut,1,weathered,1,,grid,156_wet_stone_setts_limewash_walnut_weathered.png
+157,Wet Stone Setts,Streets and Alleys,surface,bricks,terracotta_cedar,2,standard,0,,grid,157_wet_stone_setts_terracotta_cedar_standard.png
+158,Wet Stone Setts,Streets and Alleys,surface,bricks,terracotta_cedar,2,weathered,1,,grid,158_wet_stone_setts_terracotta_cedar_weathered.png
+159,Wet Stone Setts,Streets and Alleys,surface,bricks,slate_whitewood,3,standard,0,,grid,159_wet_stone_setts_slate_whitewood_standard.png
+160,Wet Stone Setts,Streets and Alleys,surface,bricks,slate_whitewood,3,weathered,1,,grid,160_wet_stone_setts_slate_whitewood_weathered.png
+161,Straight Sidewalk Curb,Streets and Alleys,streetedge,straight,stone_oak,0,standard,0,,layer,161_straight_sidewalk_curb_stone_oak_standard.png
+162,Straight Sidewalk Curb,Streets and Alleys,streetedge,straight,stone_oak,0,weathered,1,,layer,162_straight_sidewalk_curb_stone_oak_weathered.png
+163,Straight Sidewalk Curb,Streets and Alleys,streetedge,straight,limewash_walnut,1,standard,0,,layer,163_straight_sidewalk_curb_limewash_walnut_standard.png
+164,Straight Sidewalk Curb,Streets and Alleys,streetedge,straight,limewash_walnut,1,weathered,1,,layer,164_straight_sidewalk_curb_limewash_walnut_weathered.png
+165,Straight Sidewalk Curb,Streets and Alleys,streetedge,straight,terracotta_cedar,2,standard,0,,layer,165_straight_sidewalk_curb_terracotta_cedar_standard.png
+166,Straight Sidewalk Curb,Streets and Alleys,streetedge,straight,terracotta_cedar,2,weathered,1,,layer,166_straight_sidewalk_curb_terracotta_cedar_weathered.png
+167,Straight Sidewalk Curb,Streets and Alleys,streetedge,straight,slate_whitewood,3,standard,0,,layer,167_straight_sidewalk_curb_slate_whitewood_standard.png
+168,Straight Sidewalk Curb,Streets and Alleys,streetedge,straight,slate_whitewood,3,weathered,1,,layer,168_straight_sidewalk_curb_slate_whitewood_weathered.png
+169,Convex Sidewalk Corner,Streets and Alleys,streetedge,outer,stone_oak,0,standard,0,,layer,169_convex_sidewalk_corner_stone_oak_standard.png
+170,Convex Sidewalk Corner,Streets and Alleys,streetedge,outer,stone_oak,0,weathered,1,,layer,170_convex_sidewalk_corner_stone_oak_weathered.png
+171,Convex Sidewalk Corner,Streets and Alleys,streetedge,outer,limewash_walnut,1,standard,0,,layer,171_convex_sidewalk_corner_limewash_walnut_standard.png
+172,Convex Sidewalk Corner,Streets and Alleys,streetedge,outer,limewash_walnut,1,weathered,1,,layer,172_convex_sidewalk_corner_limewash_walnut_weathered.png
+173,Convex Sidewalk Corner,Streets and Alleys,streetedge,outer,terracotta_cedar,2,standard,0,,layer,173_convex_sidewalk_corner_terracotta_cedar_standard.png
+174,Convex Sidewalk Corner,Streets and Alleys,streetedge,outer,terracotta_cedar,2,weathered,1,,layer,174_convex_sidewalk_corner_terracotta_cedar_weathered.png
+175,Convex Sidewalk Corner,Streets and Alleys,streetedge,outer,slate_whitewood,3,standard,0,,layer,175_convex_sidewalk_corner_slate_whitewood_standard.png
+176,Convex Sidewalk Corner,Streets and Alleys,streetedge,outer,slate_whitewood,3,weathered,1,,layer,176_convex_sidewalk_corner_slate_whitewood_weathered.png
+177,Concave Sidewalk Corner,Streets and Alleys,streetedge,inner,stone_oak,0,standard,0,,layer,177_concave_sidewalk_corner_stone_oak_standard.png
+178,Concave Sidewalk Corner,Streets and Alleys,streetedge,inner,stone_oak,0,weathered,1,,layer,178_concave_sidewalk_corner_stone_oak_weathered.png
+179,Concave Sidewalk Corner,Streets and Alleys,streetedge,inner,limewash_walnut,1,standard,0,,layer,179_concave_sidewalk_corner_limewash_walnut_standard.png
+180,Concave Sidewalk Corner,Streets and Alleys,streetedge,inner,limewash_walnut,1,weathered,1,,layer,180_concave_sidewalk_corner_limewash_walnut_weathered.png
+181,Concave Sidewalk Corner,Streets and Alleys,streetedge,inner,terracotta_cedar,2,standard,0,,layer,181_concave_sidewalk_corner_terracotta_cedar_standard.png
+182,Concave Sidewalk Corner,Streets and Alleys,streetedge,inner,terracotta_cedar,2,weathered,1,,layer,182_concave_sidewalk_corner_terracotta_cedar_weathered.png
+183,Concave Sidewalk Corner,Streets and Alleys,streetedge,inner,slate_whitewood,3,standard,0,,layer,183_concave_sidewalk_corner_slate_whitewood_standard.png
+184,Concave Sidewalk Corner,Streets and Alleys,streetedge,inner,slate_whitewood,3,weathered,1,,layer,184_concave_sidewalk_corner_slate_whitewood_weathered.png
+185,Linear Drain Strip,Streets and Alleys,streetedge,gutter,stone_oak,0,standard,0,,layer,185_linear_drain_strip_stone_oak_standard.png
+186,Linear Drain Strip,Streets and Alleys,streetedge,gutter,stone_oak,0,weathered,1,,layer,186_linear_drain_strip_stone_oak_weathered.png
+187,Linear Drain Strip,Streets and Alleys,streetedge,gutter,limewash_walnut,1,standard,0,,layer,187_linear_drain_strip_limewash_walnut_standard.png
+188,Linear Drain Strip,Streets and Alleys,streetedge,gutter,limewash_walnut,1,weathered,1,,layer,188_linear_drain_strip_limewash_walnut_weathered.png
+189,Linear Drain Strip,Streets and Alleys,streetedge,gutter,terracotta_cedar,2,standard,0,,layer,189_linear_drain_strip_terracotta_cedar_standard.png
+190,Linear Drain Strip,Streets and Alleys,streetedge,gutter,terracotta_cedar,2,weathered,1,,layer,190_linear_drain_strip_terracotta_cedar_weathered.png
+191,Linear Drain Strip,Streets and Alleys,streetedge,gutter,slate_whitewood,3,standard,0,,layer,191_linear_drain_strip_slate_whitewood_standard.png
+192,Linear Drain Strip,Streets and Alleys,streetedge,gutter,slate_whitewood,3,weathered,1,,layer,192_linear_drain_strip_slate_whitewood_weathered.png
+193,Ground Solid Bay,Townhouse Floors,facade,ground_solid,stone_oak,0,standard,0,,layer,193_ground_solid_bay_stone_oak_standard.png
+194,Ground Solid Bay,Townhouse Floors,facade,ground_solid,stone_oak,0,weathered,1,,layer,194_ground_solid_bay_stone_oak_weathered.png
+195,Ground Solid Bay,Townhouse Floors,facade,ground_solid,limewash_walnut,1,standard,0,,layer,195_ground_solid_bay_limewash_walnut_standard.png
+196,Ground Solid Bay,Townhouse Floors,facade,ground_solid,limewash_walnut,1,weathered,1,,layer,196_ground_solid_bay_limewash_walnut_weathered.png
+197,Ground Solid Bay,Townhouse Floors,facade,ground_solid,terracotta_cedar,2,standard,0,,layer,197_ground_solid_bay_terracotta_cedar_standard.png
+198,Ground Solid Bay,Townhouse Floors,facade,ground_solid,terracotta_cedar,2,weathered,1,,layer,198_ground_solid_bay_terracotta_cedar_weathered.png
+199,Ground Solid Bay,Townhouse Floors,facade,ground_solid,slate_whitewood,3,standard,0,,layer,199_ground_solid_bay_slate_whitewood_standard.png
+200,Ground Solid Bay,Townhouse Floors,facade,ground_solid,slate_whitewood,3,weathered,1,,layer,200_ground_solid_bay_slate_whitewood_weathered.png
+201,Ground Door Bay,Townhouse Floors,facade,ground_door,stone_oak,0,standard,0,,layer,201_ground_door_bay_stone_oak_standard.png
+202,Ground Door Bay,Townhouse Floors,facade,ground_door,stone_oak,0,weathered,1,,layer,202_ground_door_bay_stone_oak_weathered.png
+203,Ground Door Bay,Townhouse Floors,facade,ground_door,limewash_walnut,1,standard,0,,layer,203_ground_door_bay_limewash_walnut_standard.png
+204,Ground Door Bay,Townhouse Floors,facade,ground_door,limewash_walnut,1,weathered,1,,layer,204_ground_door_bay_limewash_walnut_weathered.png
+205,Ground Door Bay,Townhouse Floors,facade,ground_door,terracotta_cedar,2,standard,0,,layer,205_ground_door_bay_terracotta_cedar_standard.png
+206,Ground Door Bay,Townhouse Floors,facade,ground_door,terracotta_cedar,2,weathered,1,,layer,206_ground_door_bay_terracotta_cedar_weathered.png
+207,Ground Door Bay,Townhouse Floors,facade,ground_door,slate_whitewood,3,standard,0,,layer,207_ground_door_bay_slate_whitewood_standard.png
+208,Ground Door Bay,Townhouse Floors,facade,ground_door,slate_whitewood,3,weathered,1,,layer,208_ground_door_bay_slate_whitewood_weathered.png
+209,Ground Shop Window,Townhouse Floors,facade,ground_shop,stone_oak,0,standard,0,,layer,209_ground_shop_window_stone_oak_standard.png
+210,Ground Shop Window,Townhouse Floors,facade,ground_shop,stone_oak,0,weathered,1,,layer,210_ground_shop_window_stone_oak_weathered.png
+211,Ground Shop Window,Townhouse Floors,facade,ground_shop,limewash_walnut,1,standard,0,,layer,211_ground_shop_window_limewash_walnut_standard.png
+212,Ground Shop Window,Townhouse Floors,facade,ground_shop,limewash_walnut,1,weathered,1,,layer,212_ground_shop_window_limewash_walnut_weathered.png
+213,Ground Shop Window,Townhouse Floors,facade,ground_shop,terracotta_cedar,2,standard,0,,layer,213_ground_shop_window_terracotta_cedar_standard.png
+214,Ground Shop Window,Townhouse Floors,facade,ground_shop,terracotta_cedar,2,weathered,1,,layer,214_ground_shop_window_terracotta_cedar_weathered.png
+215,Ground Shop Window,Townhouse Floors,facade,ground_shop,slate_whitewood,3,standard,0,,layer,215_ground_shop_window_slate_whitewood_standard.png
+216,Ground Shop Window,Townhouse Floors,facade,ground_shop,slate_whitewood,3,weathered,1,,layer,216_ground_shop_window_slate_whitewood_weathered.png
+217,Ground Arcade Bay,Townhouse Floors,facade,ground_arcade,stone_oak,0,standard,0,,layer,217_ground_arcade_bay_stone_oak_standard.png
+218,Ground Arcade Bay,Townhouse Floors,facade,ground_arcade,stone_oak,0,weathered,1,,layer,218_ground_arcade_bay_stone_oak_weathered.png
+219,Ground Arcade Bay,Townhouse Floors,facade,ground_arcade,limewash_walnut,1,standard,0,,layer,219_ground_arcade_bay_limewash_walnut_standard.png
+220,Ground Arcade Bay,Townhouse Floors,facade,ground_arcade,limewash_walnut,1,weathered,1,,layer,220_ground_arcade_bay_limewash_walnut_weathered.png
+221,Ground Arcade Bay,Townhouse Floors,facade,ground_arcade,terracotta_cedar,2,standard,0,,layer,221_ground_arcade_bay_terracotta_cedar_standard.png
+222,Ground Arcade Bay,Townhouse Floors,facade,ground_arcade,terracotta_cedar,2,weathered,1,,layer,222_ground_arcade_bay_terracotta_cedar_weathered.png
+223,Ground Arcade Bay,Townhouse Floors,facade,ground_arcade,slate_whitewood,3,standard,0,,layer,223_ground_arcade_bay_slate_whitewood_standard.png
+224,Ground Arcade Bay,Townhouse Floors,facade,ground_arcade,slate_whitewood,3,weathered,1,,layer,224_ground_arcade_bay_slate_whitewood_weathered.png
+225,Ground Carriage Passage,Townhouse Floors,facade,ground_passage,stone_oak,0,standard,0,,layer,225_ground_carriage_passage_stone_oak_standard.png
+226,Ground Carriage Passage,Townhouse Floors,facade,ground_passage,stone_oak,0,weathered,1,,layer,226_ground_carriage_passage_stone_oak_weathered.png
+227,Ground Carriage Passage,Townhouse Floors,facade,ground_passage,limewash_walnut,1,standard,0,,layer,227_ground_carriage_passage_limewash_walnut_standard.png
+228,Ground Carriage Passage,Townhouse Floors,facade,ground_passage,limewash_walnut,1,weathered,1,,layer,228_ground_carriage_passage_limewash_walnut_weathered.png
+229,Ground Carriage Passage,Townhouse Floors,facade,ground_passage,terracotta_cedar,2,standard,0,,layer,229_ground_carriage_passage_terracotta_cedar_standard.png
+230,Ground Carriage Passage,Townhouse Floors,facade,ground_passage,terracotta_cedar,2,weathered,1,,layer,230_ground_carriage_passage_terracotta_cedar_weathered.png
+231,Ground Carriage Passage,Townhouse Floors,facade,ground_passage,slate_whitewood,3,standard,0,,layer,231_ground_carriage_passage_slate_whitewood_standard.png
+232,Ground Carriage Passage,Townhouse Floors,facade,ground_passage,slate_whitewood,3,weathered,1,,layer,232_ground_carriage_passage_slate_whitewood_weathered.png
+233,Ground Corner Return,Townhouse Floors,facade,ground_corner,stone_oak,0,standard,0,,layer,233_ground_corner_return_stone_oak_standard.png
+234,Ground Corner Return,Townhouse Floors,facade,ground_corner,stone_oak,0,weathered,1,,layer,234_ground_corner_return_stone_oak_weathered.png
+235,Ground Corner Return,Townhouse Floors,facade,ground_corner,limewash_walnut,1,standard,0,,layer,235_ground_corner_return_limewash_walnut_standard.png
+236,Ground Corner Return,Townhouse Floors,facade,ground_corner,limewash_walnut,1,weathered,1,,layer,236_ground_corner_return_limewash_walnut_weathered.png
+237,Ground Corner Return,Townhouse Floors,facade,ground_corner,terracotta_cedar,2,standard,0,,layer,237_ground_corner_return_terracotta_cedar_standard.png
+238,Ground Corner Return,Townhouse Floors,facade,ground_corner,terracotta_cedar,2,weathered,1,,layer,238_ground_corner_return_terracotta_cedar_weathered.png
+239,Ground Corner Return,Townhouse Floors,facade,ground_corner,slate_whitewood,3,standard,0,,layer,239_ground_corner_return_slate_whitewood_standard.png
+240,Ground Corner Return,Townhouse Floors,facade,ground_corner,slate_whitewood,3,weathered,1,,layer,240_ground_corner_return_slate_whitewood_weathered.png
+241,Upper Twin Sash Bay,Townhouse Floors,facade,upper_sash,stone_oak,0,standard,0,,layer,241_upper_twin_sash_bay_stone_oak_standard.png
+242,Upper Twin Sash Bay,Townhouse Floors,facade,upper_sash,stone_oak,0,weathered,1,,layer,242_upper_twin_sash_bay_stone_oak_weathered.png
+243,Upper Twin Sash Bay,Townhouse Floors,facade,upper_sash,limewash_walnut,1,standard,0,,layer,243_upper_twin_sash_bay_limewash_walnut_standard.png
+244,Upper Twin Sash Bay,Townhouse Floors,facade,upper_sash,limewash_walnut,1,weathered,1,,layer,244_upper_twin_sash_bay_limewash_walnut_weathered.png
+245,Upper Twin Sash Bay,Townhouse Floors,facade,upper_sash,terracotta_cedar,2,standard,0,,layer,245_upper_twin_sash_bay_terracotta_cedar_standard.png
+246,Upper Twin Sash Bay,Townhouse Floors,facade,upper_sash,terracotta_cedar,2,weathered,1,,layer,246_upper_twin_sash_bay_terracotta_cedar_weathered.png
+247,Upper Twin Sash Bay,Townhouse Floors,facade,upper_sash,slate_whitewood,3,standard,0,,layer,247_upper_twin_sash_bay_slate_whitewood_standard.png
+248,Upper Twin Sash Bay,Townhouse Floors,facade,upper_sash,slate_whitewood,3,weathered,1,,layer,248_upper_twin_sash_bay_slate_whitewood_weathered.png
+249,Upper Shutter Bay,Townhouse Floors,facade,upper_shutter,stone_oak,0,standard,0,,layer,249_upper_shutter_bay_stone_oak_standard.png
+250,Upper Shutter Bay,Townhouse Floors,facade,upper_shutter,stone_oak,0,weathered,1,,layer,250_upper_shutter_bay_stone_oak_weathered.png
+251,Upper Shutter Bay,Townhouse Floors,facade,upper_shutter,limewash_walnut,1,standard,0,,layer,251_upper_shutter_bay_limewash_walnut_standard.png
+252,Upper Shutter Bay,Townhouse Floors,facade,upper_shutter,limewash_walnut,1,weathered,1,,layer,252_upper_shutter_bay_limewash_walnut_weathered.png
+253,Upper Shutter Bay,Townhouse Floors,facade,upper_shutter,terracotta_cedar,2,standard,0,,layer,253_upper_shutter_bay_terracotta_cedar_standard.png
+254,Upper Shutter Bay,Townhouse Floors,facade,upper_shutter,terracotta_cedar,2,weathered,1,,layer,254_upper_shutter_bay_terracotta_cedar_weathered.png
+255,Upper Shutter Bay,Townhouse Floors,facade,upper_shutter,slate_whitewood,3,standard,0,,layer,255_upper_shutter_bay_slate_whitewood_standard.png
+256,Upper Shutter Bay,Townhouse Floors,facade,upper_shutter,slate_whitewood,3,weathered,1,,layer,256_upper_shutter_bay_slate_whitewood_weathered.png
+257,Upper Half Timber Bay,Townhouse Floors,facade,upper_timber,stone_oak,0,standard,0,,layer,257_upper_half_timber_bay_stone_oak_standard.png
+258,Upper Half Timber Bay,Townhouse Floors,facade,upper_timber,stone_oak,0,weathered,1,,layer,258_upper_half_timber_bay_stone_oak_weathered.png
+259,Upper Half Timber Bay,Townhouse Floors,facade,upper_timber,limewash_walnut,1,standard,0,,layer,259_upper_half_timber_bay_limewash_walnut_standard.png
+260,Upper Half Timber Bay,Townhouse Floors,facade,upper_timber,limewash_walnut,1,weathered,1,,layer,260_upper_half_timber_bay_limewash_walnut_weathered.png
+261,Upper Half Timber Bay,Townhouse Floors,facade,upper_timber,terracotta_cedar,2,standard,0,,layer,261_upper_half_timber_bay_terracotta_cedar_standard.png
+262,Upper Half Timber Bay,Townhouse Floors,facade,upper_timber,terracotta_cedar,2,weathered,1,,layer,262_upper_half_timber_bay_terracotta_cedar_weathered.png
+263,Upper Half Timber Bay,Townhouse Floors,facade,upper_timber,slate_whitewood,3,standard,0,,layer,263_upper_half_timber_bay_slate_whitewood_standard.png
+264,Upper Half Timber Bay,Townhouse Floors,facade,upper_timber,slate_whitewood,3,weathered,1,,layer,264_upper_half_timber_bay_slate_whitewood_weathered.png
+265,Upper Jetty Bay,Townhouse Floors,facade,upper_jetty,stone_oak,0,standard,0,,layer,265_upper_jetty_bay_stone_oak_standard.png
+266,Upper Jetty Bay,Townhouse Floors,facade,upper_jetty,stone_oak,0,weathered,1,,layer,266_upper_jetty_bay_stone_oak_weathered.png
+267,Upper Jetty Bay,Townhouse Floors,facade,upper_jetty,limewash_walnut,1,standard,0,,layer,267_upper_jetty_bay_limewash_walnut_standard.png
+268,Upper Jetty Bay,Townhouse Floors,facade,upper_jetty,limewash_walnut,1,weathered,1,,layer,268_upper_jetty_bay_limewash_walnut_weathered.png
+269,Upper Jetty Bay,Townhouse Floors,facade,upper_jetty,terracotta_cedar,2,standard,0,,layer,269_upper_jetty_bay_terracotta_cedar_standard.png
+270,Upper Jetty Bay,Townhouse Floors,facade,upper_jetty,terracotta_cedar,2,weathered,1,,layer,270_upper_jetty_bay_terracotta_cedar_weathered.png
+271,Upper Jetty Bay,Townhouse Floors,facade,upper_jetty,slate_whitewood,3,standard,0,,layer,271_upper_jetty_bay_slate_whitewood_standard.png
+272,Upper Jetty Bay,Townhouse Floors,facade,upper_jetty,slate_whitewood,3,weathered,1,,layer,272_upper_jetty_bay_slate_whitewood_weathered.png
+273,Upper Oriel Window,Townhouse Floors,facade,upper_oriel,stone_oak,0,standard,0,,layer,273_upper_oriel_window_stone_oak_standard.png
+274,Upper Oriel Window,Townhouse Floors,facade,upper_oriel,stone_oak,0,weathered,1,,layer,274_upper_oriel_window_stone_oak_weathered.png
+275,Upper Oriel Window,Townhouse Floors,facade,upper_oriel,limewash_walnut,1,standard,0,,layer,275_upper_oriel_window_limewash_walnut_standard.png
+276,Upper Oriel Window,Townhouse Floors,facade,upper_oriel,limewash_walnut,1,weathered,1,,layer,276_upper_oriel_window_limewash_walnut_weathered.png
+277,Upper Oriel Window,Townhouse Floors,facade,upper_oriel,terracotta_cedar,2,standard,0,,layer,277_upper_oriel_window_terracotta_cedar_standard.png
+278,Upper Oriel Window,Townhouse Floors,facade,upper_oriel,terracotta_cedar,2,weathered,1,,layer,278_upper_oriel_window_terracotta_cedar_weathered.png
+279,Upper Oriel Window,Townhouse Floors,facade,upper_oriel,slate_whitewood,3,standard,0,,layer,279_upper_oriel_window_slate_whitewood_standard.png
+280,Upper Oriel Window,Townhouse Floors,facade,upper_oriel,slate_whitewood,3,weathered,1,,layer,280_upper_oriel_window_slate_whitewood_weathered.png
+281,Upper Corner Return,Townhouse Floors,facade,upper_corner,stone_oak,0,standard,0,,layer,281_upper_corner_return_stone_oak_standard.png
+282,Upper Corner Return,Townhouse Floors,facade,upper_corner,stone_oak,0,weathered,1,,layer,282_upper_corner_return_stone_oak_weathered.png
+283,Upper Corner Return,Townhouse Floors,facade,upper_corner,limewash_walnut,1,standard,0,,layer,283_upper_corner_return_limewash_walnut_standard.png
+284,Upper Corner Return,Townhouse Floors,facade,upper_corner,limewash_walnut,1,weathered,1,,layer,284_upper_corner_return_limewash_walnut_weathered.png
+285,Upper Corner Return,Townhouse Floors,facade,upper_corner,terracotta_cedar,2,standard,0,,layer,285_upper_corner_return_terracotta_cedar_standard.png
+286,Upper Corner Return,Townhouse Floors,facade,upper_corner,terracotta_cedar,2,weathered,1,,layer,286_upper_corner_return_terracotta_cedar_weathered.png
+287,Upper Corner Return,Townhouse Floors,facade,upper_corner,slate_whitewood,3,standard,0,,layer,287_upper_corner_return_slate_whitewood_standard.png
+288,Upper Corner Return,Townhouse Floors,facade,upper_corner,slate_whitewood,3,weathered,1,,layer,288_upper_corner_return_slate_whitewood_weathered.png
+289,Upper Blank Infill,Townhouse Floors,facade,upper_solid,stone_oak,0,standard,0,,layer,289_upper_blank_infill_stone_oak_standard.png
+290,Upper Blank Infill,Townhouse Floors,facade,upper_solid,stone_oak,0,weathered,1,,layer,290_upper_blank_infill_stone_oak_weathered.png
+291,Upper Blank Infill,Townhouse Floors,facade,upper_solid,limewash_walnut,1,standard,0,,layer,291_upper_blank_infill_limewash_walnut_standard.png
+292,Upper Blank Infill,Townhouse Floors,facade,upper_solid,limewash_walnut,1,weathered,1,,layer,292_upper_blank_infill_limewash_walnut_weathered.png
+293,Upper Blank Infill,Townhouse Floors,facade,upper_solid,terracotta_cedar,2,standard,0,,layer,293_upper_blank_infill_terracotta_cedar_standard.png
+294,Upper Blank Infill,Townhouse Floors,facade,upper_solid,terracotta_cedar,2,weathered,1,,layer,294_upper_blank_infill_terracotta_cedar_weathered.png
+295,Upper Blank Infill,Townhouse Floors,facade,upper_solid,slate_whitewood,3,standard,0,,layer,295_upper_blank_infill_slate_whitewood_standard.png
+296,Upper Blank Infill,Townhouse Floors,facade,upper_solid,slate_whitewood,3,weathered,1,,layer,296_upper_blank_infill_slate_whitewood_weathered.png
+297,Layered Balcony,Townhouse Floors,facade,balcony,stone_oak,0,standard,0,,layer,297_layered_balcony_stone_oak_standard.png
+298,Layered Balcony,Townhouse Floors,facade,balcony,stone_oak,0,weathered,1,,layer,298_layered_balcony_stone_oak_weathered.png
+299,Layered Balcony,Townhouse Floors,facade,balcony,limewash_walnut,1,standard,0,,layer,299_layered_balcony_limewash_walnut_standard.png
+300,Layered Balcony,Townhouse Floors,facade,balcony,limewash_walnut,1,weathered,1,,layer,300_layered_balcony_limewash_walnut_weathered.png
+301,Layered Balcony,Townhouse Floors,facade,balcony,terracotta_cedar,2,standard,0,,layer,301_layered_balcony_terracotta_cedar_standard.png
+302,Layered Balcony,Townhouse Floors,facade,balcony,terracotta_cedar,2,weathered,1,,layer,302_layered_balcony_terracotta_cedar_weathered.png
+303,Layered Balcony,Townhouse Floors,facade,balcony,slate_whitewood,3,standard,0,,layer,303_layered_balcony_slate_whitewood_standard.png
+304,Layered Balcony,Townhouse Floors,facade,balcony,slate_whitewood,3,weathered,1,,layer,304_layered_balcony_slate_whitewood_weathered.png
+305,Floor Band Cornice,Townhouse Floors,streetedge,cornice,stone_oak,0,standard,0,,layer,305_floor_band_cornice_stone_oak_standard.png
+306,Floor Band Cornice,Townhouse Floors,streetedge,cornice,stone_oak,0,weathered,1,,layer,306_floor_band_cornice_stone_oak_weathered.png
+307,Floor Band Cornice,Townhouse Floors,streetedge,cornice,limewash_walnut,1,standard,0,,layer,307_floor_band_cornice_limewash_walnut_standard.png
+308,Floor Band Cornice,Townhouse Floors,streetedge,cornice,limewash_walnut,1,weathered,1,,layer,308_floor_band_cornice_limewash_walnut_weathered.png
+309,Floor Band Cornice,Townhouse Floors,streetedge,cornice,terracotta_cedar,2,standard,0,,layer,309_floor_band_cornice_terracotta_cedar_standard.png
+310,Floor Band Cornice,Townhouse Floors,streetedge,cornice,terracotta_cedar,2,weathered,1,,layer,310_floor_band_cornice_terracotta_cedar_weathered.png
+311,Floor Band Cornice,Townhouse Floors,streetedge,cornice,slate_whitewood,3,standard,0,,layer,311_floor_band_cornice_slate_whitewood_standard.png
+312,Floor Band Cornice,Townhouse Floors,streetedge,cornice,slate_whitewood,3,weathered,1,,layer,312_floor_band_cornice_slate_whitewood_weathered.png
+313,Tall Gable Module,Roof and Street Details,roofline,gable,stone_oak,0,standard,0,,layer,313_tall_gable_module_stone_oak_standard.png
+314,Tall Gable Module,Roof and Street Details,roofline,gable,stone_oak,0,weathered,1,,layer,314_tall_gable_module_stone_oak_weathered.png
+315,Tall Gable Module,Roof and Street Details,roofline,gable,limewash_walnut,1,standard,0,,layer,315_tall_gable_module_limewash_walnut_standard.png
+316,Tall Gable Module,Roof and Street Details,roofline,gable,limewash_walnut,1,weathered,1,,layer,316_tall_gable_module_limewash_walnut_weathered.png
+317,Tall Gable Module,Roof and Street Details,roofline,gable,terracotta_cedar,2,standard,0,,layer,317_tall_gable_module_terracotta_cedar_standard.png
+318,Tall Gable Module,Roof and Street Details,roofline,gable,terracotta_cedar,2,weathered,1,,layer,318_tall_gable_module_terracotta_cedar_weathered.png
+319,Tall Gable Module,Roof and Street Details,roofline,gable,slate_whitewood,3,standard,0,,layer,319_tall_gable_module_slate_whitewood_standard.png
+320,Tall Gable Module,Roof and Street Details,roofline,gable,slate_whitewood,3,weathered,1,,layer,320_tall_gable_module_slate_whitewood_weathered.png
+321,Low Slate Module,Roof and Street Details,roofline,slate,stone_oak,0,standard,0,,layer,321_low_slate_module_stone_oak_standard.png
+322,Low Slate Module,Roof and Street Details,roofline,slate,stone_oak,0,weathered,1,,layer,322_low_slate_module_stone_oak_weathered.png
+323,Low Slate Module,Roof and Street Details,roofline,slate,limewash_walnut,1,standard,0,,layer,323_low_slate_module_limewash_walnut_standard.png
+324,Low Slate Module,Roof and Street Details,roofline,slate,limewash_walnut,1,weathered,1,,layer,324_low_slate_module_limewash_walnut_weathered.png
+325,Low Slate Module,Roof and Street Details,roofline,slate,terracotta_cedar,2,standard,0,,layer,325_low_slate_module_terracotta_cedar_standard.png
+326,Low Slate Module,Roof and Street Details,roofline,slate,terracotta_cedar,2,weathered,1,,layer,326_low_slate_module_terracotta_cedar_weathered.png
+327,Low Slate Module,Roof and Street Details,roofline,slate,slate_whitewood,3,standard,0,,layer,327_low_slate_module_slate_whitewood_standard.png
+328,Low Slate Module,Roof and Street Details,roofline,slate,slate_whitewood,3,weathered,1,,layer,328_low_slate_module_slate_whitewood_weathered.png
+329,Terracotta Roof Module,Roof and Street Details,roofline,terracotta,stone_oak,0,standard,0,,layer,329_terracotta_roof_module_stone_oak_standard.png
+330,Terracotta Roof Module,Roof and Street Details,roofline,terracotta,stone_oak,0,weathered,1,,layer,330_terracotta_roof_module_stone_oak_weathered.png
+331,Terracotta Roof Module,Roof and Street Details,roofline,terracotta,limewash_walnut,1,standard,0,,layer,331_terracotta_roof_module_limewash_walnut_standard.png
+332,Terracotta Roof Module,Roof and Street Details,roofline,terracotta,limewash_walnut,1,weathered,1,,layer,332_terracotta_roof_module_limewash_walnut_weathered.png
+333,Terracotta Roof Module,Roof and Street Details,roofline,terracotta,terracotta_cedar,2,standard,0,,layer,333_terracotta_roof_module_terracotta_cedar_standard.png
+334,Terracotta Roof Module,Roof and Street Details,roofline,terracotta,terracotta_cedar,2,weathered,1,,layer,334_terracotta_roof_module_terracotta_cedar_weathered.png
+335,Terracotta Roof Module,Roof and Street Details,roofline,terracotta,slate_whitewood,3,standard,0,,layer,335_terracotta_roof_module_slate_whitewood_standard.png
+336,Terracotta Roof Module,Roof and Street Details,roofline,terracotta,slate_whitewood,3,weathered,1,,layer,336_terracotta_roof_module_slate_whitewood_weathered.png
+337,Hipped Corner Roof,Roof and Street Details,roofline,hip,stone_oak,0,standard,0,,layer,337_hipped_corner_roof_stone_oak_standard.png
+338,Hipped Corner Roof,Roof and Street Details,roofline,hip,stone_oak,0,weathered,1,,layer,338_hipped_corner_roof_stone_oak_weathered.png
+339,Hipped Corner Roof,Roof and Street Details,roofline,hip,limewash_walnut,1,standard,0,,layer,339_hipped_corner_roof_limewash_walnut_standard.png
+340,Hipped Corner Roof,Roof and Street Details,roofline,hip,limewash_walnut,1,weathered,1,,layer,340_hipped_corner_roof_limewash_walnut_weathered.png
+341,Hipped Corner Roof,Roof and Street Details,roofline,hip,terracotta_cedar,2,standard,0,,layer,341_hipped_corner_roof_terracotta_cedar_standard.png
+342,Hipped Corner Roof,Roof and Street Details,roofline,hip,terracotta_cedar,2,weathered,1,,layer,342_hipped_corner_roof_terracotta_cedar_weathered.png
+343,Hipped Corner Roof,Roof and Street Details,roofline,hip,slate_whitewood,3,standard,0,,layer,343_hipped_corner_roof_slate_whitewood_standard.png
+344,Hipped Corner Roof,Roof and Street Details,roofline,hip,slate_whitewood,3,weathered,1,,layer,344_hipped_corner_roof_slate_whitewood_weathered.png
+345,Dormer Roof Module,Roof and Street Details,roofline,dormer,stone_oak,0,standard,0,,layer,345_dormer_roof_module_stone_oak_standard.png
+346,Dormer Roof Module,Roof and Street Details,roofline,dormer,stone_oak,0,weathered,1,,layer,346_dormer_roof_module_stone_oak_weathered.png
+347,Dormer Roof Module,Roof and Street Details,roofline,dormer,limewash_walnut,1,standard,0,,layer,347_dormer_roof_module_limewash_walnut_standard.png
+348,Dormer Roof Module,Roof and Street Details,roofline,dormer,limewash_walnut,1,weathered,1,,layer,348_dormer_roof_module_limewash_walnut_weathered.png
+349,Dormer Roof Module,Roof and Street Details,roofline,dormer,terracotta_cedar,2,standard,0,,layer,349_dormer_roof_module_terracotta_cedar_standard.png
+350,Dormer Roof Module,Roof and Street Details,roofline,dormer,terracotta_cedar,2,weathered,1,,layer,350_dormer_roof_module_terracotta_cedar_weathered.png
+351,Dormer Roof Module,Roof and Street Details,roofline,dormer,slate_whitewood,3,standard,0,,layer,351_dormer_roof_module_slate_whitewood_standard.png
+352,Dormer Roof Module,Roof and Street Details,roofline,dormer,slate_whitewood,3,weathered,1,,layer,352_dormer_roof_module_slate_whitewood_weathered.png
+353,Roof Chimney Insert,Roof and Street Details,roofline,chimney,stone_oak,0,standard,0,,layer,353_roof_chimney_insert_stone_oak_standard.png
+354,Roof Chimney Insert,Roof and Street Details,roofline,chimney,stone_oak,0,weathered,1,,layer,354_roof_chimney_insert_stone_oak_weathered.png
+355,Roof Chimney Insert,Roof and Street Details,roofline,chimney,limewash_walnut,1,standard,0,,layer,355_roof_chimney_insert_limewash_walnut_standard.png
+356,Roof Chimney Insert,Roof and Street Details,roofline,chimney,limewash_walnut,1,weathered,1,,layer,356_roof_chimney_insert_limewash_walnut_weathered.png
+357,Roof Chimney Insert,Roof and Street Details,roofline,chimney,terracotta_cedar,2,standard,0,,layer,357_roof_chimney_insert_terracotta_cedar_standard.png
+358,Roof Chimney Insert,Roof and Street Details,roofline,chimney,terracotta_cedar,2,weathered,1,,layer,358_roof_chimney_insert_terracotta_cedar_weathered.png
+359,Roof Chimney Insert,Roof and Street Details,roofline,chimney,slate_whitewood,3,standard,0,,layer,359_roof_chimney_insert_slate_whitewood_standard.png
+360,Roof Chimney Insert,Roof and Street Details,roofline,chimney,slate_whitewood,3,weathered,1,,layer,360_roof_chimney_insert_slate_whitewood_weathered.png
+361,Rain Downspout,Roof and Street Details,streetedge,spout,stone_oak,0,standard,0,,bottom,361_rain_downspout_stone_oak_standard.png
+362,Rain Downspout,Roof and Street Details,streetedge,spout,stone_oak,0,weathered,1,,bottom,362_rain_downspout_stone_oak_weathered.png
+363,Rain Downspout,Roof and Street Details,streetedge,spout,limewash_walnut,1,standard,0,,bottom,363_rain_downspout_limewash_walnut_standard.png
+364,Rain Downspout,Roof and Street Details,streetedge,spout,limewash_walnut,1,weathered,1,,bottom,364_rain_downspout_limewash_walnut_weathered.png
+365,Rain Downspout,Roof and Street Details,streetedge,spout,terracotta_cedar,2,standard,0,,bottom,365_rain_downspout_terracotta_cedar_standard.png
+366,Rain Downspout,Roof and Street Details,streetedge,spout,terracotta_cedar,2,weathered,1,,bottom,366_rain_downspout_terracotta_cedar_weathered.png
+367,Rain Downspout,Roof and Street Details,streetedge,spout,slate_whitewood,3,standard,0,,bottom,367_rain_downspout_slate_whitewood_standard.png
+368,Rain Downspout,Roof and Street Details,streetedge,spout,slate_whitewood,3,weathered,1,,bottom,368_rain_downspout_slate_whitewood_weathered.png
+369,Street Bollard,Roof and Street Details,streetedge,bollard,stone_oak,0,standard,0,,bottom,369_street_bollard_stone_oak_standard.png
+370,Street Bollard,Roof and Street Details,streetedge,bollard,stone_oak,0,weathered,1,,bottom,370_street_bollard_stone_oak_weathered.png
+371,Street Bollard,Roof and Street Details,streetedge,bollard,limewash_walnut,1,standard,0,,bottom,371_street_bollard_limewash_walnut_standard.png
+372,Street Bollard,Roof and Street Details,streetedge,bollard,limewash_walnut,1,weathered,1,,bottom,372_street_bollard_limewash_walnut_weathered.png
+373,Street Bollard,Roof and Street Details,streetedge,bollard,terracotta_cedar,2,standard,0,,bottom,373_street_bollard_terracotta_cedar_standard.png
+374,Street Bollard,Roof and Street Details,streetedge,bollard,terracotta_cedar,2,weathered,1,,bottom,374_street_bollard_terracotta_cedar_weathered.png
+375,Street Bollard,Roof and Street Details,streetedge,bollard,slate_whitewood,3,standard,0,,bottom,375_street_bollard_slate_whitewood_standard.png
+376,Street Bollard,Roof and Street Details,streetedge,bollard,slate_whitewood,3,weathered,1,,bottom,376_street_bollard_slate_whitewood_weathered.png
+377,Cellar Coal Grate,Roof and Street Details,hardware,grate,stone_oak,0,closed,0,,bottom,377_cellar_coal_grate_stone_oak_closed.png
+378,Cellar Coal Grate,Roof and Street Details,hardware,grate,stone_oak,0,open,1,,bottom,378_cellar_coal_grate_stone_oak_open.png
+379,Cellar Coal Grate,Roof and Street Details,hardware,grate,limewash_walnut,1,closed,0,,bottom,379_cellar_coal_grate_limewash_walnut_closed.png
+380,Cellar Coal Grate,Roof and Street Details,hardware,grate,limewash_walnut,1,open,1,,bottom,380_cellar_coal_grate_limewash_walnut_open.png
+381,Cellar Coal Grate,Roof and Street Details,hardware,grate,terracotta_cedar,2,closed,0,,bottom,381_cellar_coal_grate_terracotta_cedar_closed.png
+382,Cellar Coal Grate,Roof and Street Details,hardware,grate,terracotta_cedar,2,open,1,,bottom,382_cellar_coal_grate_terracotta_cedar_open.png
+383,Cellar Coal Grate,Roof and Street Details,hardware,grate,slate_whitewood,3,closed,0,,bottom,383_cellar_coal_grate_slate_whitewood_closed.png
+384,Cellar Coal Grate,Roof and Street Details,hardware,grate,slate_whitewood,3,open,1,,bottom,384_cellar_coal_grate_slate_whitewood_open.png
+385,Carved Guild Sign,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,385_carved_guild_sign.png
+386,Wrought Iron Street Lantern,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,386_wrought_iron_street_lantern.png
+387,City Fountain,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,387_city_fountain.png
+388,Public Noticeboard,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,388_public_noticeboard.png
+389,Closed Street Kiosk,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,389_closed_street_kiosk.png
+390,Covered Town Handcart,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,390_covered_town_handcart.png
+391,Street Cobbler Workbench,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,391_street_cobbler_workbench.png
+392,Water Buckets,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,392_water_buckets.png
+393,Keymaker Shop Sign,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,393_keymaker_shop_sign.png
+394,Rain Barrel And Drain Tube,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,394_rain_barrel_and_drain_tube.png
+395,Wall Bench,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,395_wall_bench.png
+396,Wine Crate Stack,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,396_wine_crate_stack.png
+397,Town Crier,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,397_town_crier.png
+398,Townswoman With Basket,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,398_townswoman_with_basket.png
+399,Street Dog,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,399_street_dog.png
+400,Belfry Clock Insert,Illustrated Props,illustrated,,illustrated,0,static,0,,bottom,400_belfry_clock_insert.png

@@ -1,0 +1,768 @@
+{
+  "canvas_pixels": [
+    1024,
+    640
+  ],
+  "placements_back_to_front": [
+    {
+      "id": "137",
+      "canvas_origin": [
+        0,
+        0
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        128,
+        0
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        256,
+        0
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        384,
+        0
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        512,
+        0
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        640,
+        0
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        768,
+        0
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        896,
+        0
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        0,
+        128
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        128,
+        128
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        256,
+        128
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        384,
+        128
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        512,
+        128
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        640,
+        128
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        768,
+        128
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        896,
+        128
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        0,
+        256
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        128,
+        256
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        256,
+        256
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        384,
+        256
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        512,
+        256
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        640,
+        256
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        768,
+        256
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        896,
+        256
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        0,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        128,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        256,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        384,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        512,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        640,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        768,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        896,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        0,
+        512
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        128,
+        512
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        256,
+        512
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        384,
+        512
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        512,
+        512
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        640,
+        512
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        768,
+        512
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "137",
+      "canvas_origin": [
+        896,
+        512
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "007",
+      "canvas_origin": [
+        0,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "007",
+      "canvas_origin": [
+        128,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "007",
+      "canvas_origin": [
+        256,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "007",
+      "canvas_origin": [
+        512,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "007",
+      "canvas_origin": [
+        640,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "007",
+      "canvas_origin": [
+        768,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "007",
+      "canvas_origin": [
+        896,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "055",
+      "canvas_origin": [
+        384,
+        384
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "015",
+      "canvas_origin": [
+        384,
+        256
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "015",
+      "canvas_origin": [
+        384,
+        128
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "195",
+      "canvas_origin": [
+        0,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "259",
+      "canvas_origin": [
+        0,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "315",
+      "canvas_origin": [
+        0,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "209",
+      "canvas_origin": [
+        128,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "249",
+      "canvas_origin": [
+        128,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "250",
+      "canvas_origin": [
+        128,
+        126
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "329",
+      "canvas_origin": [
+        128,
+        126
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "353",
+      "canvas_origin": [
+        152,
+        103
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "221",
+      "canvas_origin": [
+        256,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "277",
+      "canvas_origin": [
+        256,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "278",
+      "canvas_origin": [
+        256,
+        126
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "349",
+      "canvas_origin": [
+        256,
+        126
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "301",
+      "canvas_origin": [
+        256,
+        158
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "229",
+      "canvas_origin": [
+        384,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "293",
+      "canvas_origin": [
+        384,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "294",
+      "canvas_origin": [
+        384,
+        126
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "325",
+      "canvas_origin": [
+        384,
+        126
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "221",
+      "canvas_origin": [
+        512,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "277",
+      "canvas_origin": [
+        512,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "278",
+      "canvas_origin": [
+        512,
+        126
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "349",
+      "canvas_origin": [
+        512,
+        126
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "207",
+      "canvas_origin": [
+        640,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "247",
+      "canvas_origin": [
+        640,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "319",
+      "canvas_origin": [
+        640,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "211",
+      "canvas_origin": [
+        768,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "267",
+      "canvas_origin": [
+        768,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "268",
+      "canvas_origin": [
+        768,
+        126
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "331",
+      "canvas_origin": [
+        768,
+        126
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "235",
+      "canvas_origin": [
+        896,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "283",
+      "canvas_origin": [
+        896,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "339",
+      "canvas_origin": [
+        896,
+        169
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "355",
+      "canvas_origin": [
+        920,
+        103
+      ],
+      "canvas_size": 128
+    },
+    {
+      "id": "385",
+      "canvas_origin": [
+        159,
+        150
+      ],
+      "canvas_size": 105
+    },
+    {
+      "id": "393",
+      "canvas_origin": [
+        752,
+        163
+      ],
+      "canvas_size": 100
+    },
+    {
+      "id": "395",
+      "canvas_origin": [
+        704,
+        213
+      ],
+      "canvas_size": 119
+    },
+    {
+      "id": "388",
+      "canvas_origin": [
+        52,
+        276
+      ],
+      "canvas_size": 123
+    },
+    {
+      "id": "391",
+      "canvas_origin": [
+        36,
+        466
+      ],
+      "canvas_size": 137
+    },
+    {
+      "id": "389",
+      "canvas_origin": [
+        768,
+        467
+      ],
+      "canvas_size": 144
+    },
+    {
+      "id": "387",
+      "canvas_origin": [
+        562,
+        398
+      ],
+      "canvas_size": 151
+    },
+    {
+      "id": "386",
+      "canvas_origin": [
+        231,
+        290
+      ],
+      "canvas_size": 135
+    },
+    {
+      "id": "386",
+      "canvas_origin": [
+        687,
+        300
+      ],
+      "canvas_size": 135
+    },
+    {
+      "id": "390",
+      "canvas_origin": [
+        725,
+        294
+      ],
+      "canvas_size": 127
+    },
+    {
+      "id": "397",
+      "canvas_origin": [
+        365,
+        481
+      ],
+      "canvas_size": 125
+    },
+    {
+      "id": "398",
+      "canvas_origin": [
+        491,
+        466
+      ],
+      "canvas_size": 113
+    },
+    {
+      "id": "399",
+      "canvas_origin": [
+        633,
+        462
+      ],
+      "canvas_size": 106
+    }
+  ]
+}
